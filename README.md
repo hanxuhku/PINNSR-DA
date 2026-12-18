@@ -2,10 +2,13 @@
 ## Overview
 Granular material has significant implications for industrial and geophysical processes. A long-lasting challenge, however, is seeking a unified rheology for its solid- and liquid-like behaviors under quasi-static, inertial, and even unsteady shear conditions. Here, we present a white-box machine learning framework to discover the hidden governing equation of sheared granular materials. The framework, PINNSR-DA, addresses noisy discrete particle data via physics-informed neural networks with sparse regression (PINNSR) and ensures dimensional consistency via machine learning-based dimensional analysis (DA). Applying PINNSR-DA to our discrete element method simulations of oscillatory shear flow, a general differential equation is found to govern the effective friction across steady and transient states. The equation consists of three interpretable terms, accounting respectively for linear response, nonlinear response and energy dissipation of the granular system, and the coefficients depends primarily on a dimensionless relaxation time, which is shorter for stiffer particles and thicker flow layers. This work pioneers a pathway for discovering physically interpretable governing laws in granular systems and can be readily extended to more complex scenarios involving jamming, segregation, and fluid-particle interactions.
 
-This reposititory provides data and supplementary codes for the following work: 
+This repository provides data and supplementary code for the following work:
 
-- Xu Han, Lu Jing, Chung-Yee Kwok, Gengchao Yang and Yuri Dumaresq Sobral. **"White-box machine learning for uncovering physically interpretable dimensionless governing equations for granular materials."** arXiv preprint arXiv:2509.14518 (2025).
-- The title of this preprint will be revised subsequently to **"Data-driven discovery of physically-interpretable governing equations for sheared granular materials."**
+- Xu Han, Lu Jing, Chung-Yee Kwok, Gengchao Yang, and Yuri Dumaresq Sobral. **"Data-driven discovery of governing equation for sheared granular materials in steady and transient states."** arXiv preprint [arXiv:2509.14518v1](https://arxiv.org/abs/2509.14518v1) (2025).
+
+- The preprint was subsequently revised and retitled **"White-box machine learning for uncovering physically interpretable dimensionless governing equations for granular materials."** [arXiv:2509.14518v2](https://arxiv.org/abs/2509.14518v2) (2025).
+
+- A further revised version has been accepted for publication in *Computers and Geotechnics* under the title **"Data-driven discovery of physically-interpretable governing equations for sheared granular materials."**
 
 ## System Requirements
 ### Hardware requirements
