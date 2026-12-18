@@ -4,7 +4,7 @@ Granular material has significant implications for industrial and geophysical pr
 
 This repository provides data and supplementary code for the following work:
 
-- Xu Han, Lu Jing, Chung-Yee Kwok, Gengchao Yang, and Yuri Dumaresq Sobral. **"Data-driven discovery of governing equation for sheared granular materials in steady and transient states."** arXiv preprint [arXiv:2509.14518v1](https://arxiv.org/abs/2509.14518v1) (2025).
+- Xu Han, Lu Jing, Chung Yee Kwok, Gengchao Yang, and Yuri Dumaresq Sobral. **"Data-driven discovery of governing equation for sheared granular materials in steady and transient states."** arXiv preprint [arXiv:2509.14518v1](https://arxiv.org/abs/2509.14518v1) (2025).
 
 - The preprint was subsequently revised and retitled **"White-box machine learning for uncovering physically interpretable dimensionless governing equations for granular materials."** [arXiv:2509.14518v2](https://arxiv.org/abs/2509.14518v2) (2025).
 
